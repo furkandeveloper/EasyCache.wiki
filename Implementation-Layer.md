@@ -45,4 +45,10 @@ You can customize it inherited from the provider class.
         }
     }
 ```
+Finally configure DI container for IEasyCacheService object.
+```csharp
+services.AddEasyMemoryCache();
+services.AddTransient<IEasyCacheService,SampleMemoryCacheManager>();
+```
+
 Use `EasyCacheRedisManager` or `EasyCacheMemCacheManager` for other providers.
