@@ -2,6 +2,10 @@
 
 `EasyCache.AspNetCore` includes `AutoCache` attribute.
 
+> Installation
+
+Install `EasyCache.AspNetCore` from [Nuget](https://www.nuget.org/packages/EasyCache.AspNetCore/)
+
 ### When to use AutoCache Attribute?
 With the AutoCache feature, you can cache endpoints that do not change very often.
 
