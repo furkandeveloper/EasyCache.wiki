@@ -8,5 +8,5 @@ Contents:
 	- [Memcache](MariaDb-&-MySQL)
 
 - Customize
-        - [With Abstraction Layer](Abs)
-        - [With Implementation Layer](Imp)
+        - [Abstractions](Abs)
+        - [Implementation](Imp)
