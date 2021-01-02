@@ -6,9 +6,7 @@ Contents:
 	- [Memory Cache](Memory-Cache)
 	- [Redis](Redis)
 	- [Memcache](MemCache)
-
-        - [AspNetCore](AspNetCore)
-        - [Extensions](Extensions)
+	- [Memcache](MemCache)
 
 - Customization
 	- [Abstractions Layer](Abstraction-Layer)
