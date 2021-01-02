@@ -4,7 +4,7 @@ Contents:
 
 - Getting Started
 	- [Memory Cache](Memory-Cache)
-	- [Redis](PostgreSQL)
+	- [Redis](Redis)
 	- [Memcache](MariaDb-&-MySQL)
 
 - Customization
