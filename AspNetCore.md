@@ -4,6 +4,8 @@
 
 > Installation
 
+Choice any cache provider.(`EasyCache.Memory`, `EasyCache.Redis`, `EasyCache.MemCache`)
+
 Install `EasyCache.AspNetCore` from [Nuget](https://www.nuget.org/packages/EasyCache.AspNetCore/)
 
 ### When to use AutoCache Attribute?
