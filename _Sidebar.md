@@ -7,6 +7,6 @@ Contents:
 	- [Redis](PostgreSQL)
 	- [Memcache](MariaDb-&-MySQL)
 
-- Customize
+- Customization
 	- [Abstractions Layer](SQL-Server)
 	- [Implementation Layer](PostgreSQL)
