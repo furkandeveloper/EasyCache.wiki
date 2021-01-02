@@ -8,5 +8,5 @@ Contents:
 	- [Memcache](MemCache)
 
 - Customization
-	- [Abstractions Layer](SQL-Server)
-	- [Implementation Layer](PostgreSQL)
+	- [Abstractions Layer](Abstraction-Layer)
+	- [Implementation Layer](Implementation-Layer)
